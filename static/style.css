@@ -1,0 +1,45 @@
+body {
+  font-family: sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  padding: 2em;
+}
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 2em;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+form input {
+  display: block;
+  margin: 1em 0;
+  padding: 0.5em;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+button {
+  background: #007bff;
+  color: white;
+  padding: 0.7em;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #0056b3;
+}
+.pitch ul {
+  list-style: none;
+  padding: 0;
+}
+.pitch li {
+  margin: 0.5em 0;
+}
+#response {
+  margin-top: 1em;
+  font-weight: bold;
+  color: green;
+}
